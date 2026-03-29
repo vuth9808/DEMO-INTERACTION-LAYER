@@ -1,0 +1,7 @@
+📡 PHẢN HỒI AJAX 
+━━━━━━━━━━━━━━━━━━━━━━
+Nguồn      :  data.txt (tệp cục bộ)
+Phương thức:  GET
+Kiểu dữ liệu: text/plain
+Trạng thái :  200 OK
+━━━━━━━━━━━━━━━━━━━━━━

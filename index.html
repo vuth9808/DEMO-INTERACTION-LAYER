@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>DEMO INTERACTION LAYER — JS & jQuery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Background decoration -->
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+  <div class="bg-orb orb-3"></div>
+
+  <div class="page-wrapper">
+
+    <!-- Header -->
+    <header class="site-header">
+      <div class="header-badge">jQuery · DOM · AJAX</div>
+      <h1 class="site-title">DEMO<br><span>INTERACTION LAYER</span></h1>
+      <p class="site-subtitle">Minh họa thực tế các kỹ thuật JavaScript & jQuery — nhấp chuột, kiểm tra form, tải dữ liệu. Không reload trang.</p>
+      <div class="header-dots">
+        <span></span><span></span><span></span>
+      </div>
+    </header>
+
+    <!-- Main grid -->
+    <main class="demo-grid">
+
+      <!-- ─── MỤC 1: Tương Tác Click ─── -->
+      <section class="card card--click" id="section-click">
+        <div class="card-label">01</div>
+        <div class="card-icon">⚡</div>
+        <h2 class="card-title">Tương Tác Click</h2>
+        <p class="card-desc">Thao tác DOM thuần túy — thay đổi nội dung hiển thị mà không cần gọi đến máy chủ.</p>
+
+        <div class="content-box" id="dynamic-content">
+          <div class="content-inner">
+            <span class="content-tag">Lập trình Web - 012012103111</span>
+            <p id="click-text">GV: Vũ Đình Long</p>
+          </div>
+        </div>
+
+        <button class="btn btn--primary" id="change-btn">
+          <span class="btn-text">Đổi Nội Dung</span>
+          <span class="btn-icon">→</span>
+        </button>
+
+        <div class="click-counter">
+          Đã nhấn <span id="click-count">0</span> lần
+        </div>
+      </section>
+
+      <!-- ─── MỤC 2: Kiểm Tra Form ─── -->
+      <section class="card card--form" id="section-form">
+        <div class="card-label">02</div>
+        <div class="card-icon">✦</div>
+        <h2 class="card-title">Kiểm Tra Form</h2>
+        <p class="card-desc">Xác thực dữ liệu ngay phía client — xử lý lỗi thông minh trước khi gửi lên mạng.</p>
+
+        <div class="form-group" id="group-name">
+          <label class="form-label" for="input-name">Họ và Tên</label>
+          <div class="input-wrapper">
+            <input
+              type="text"
+              id="input-name"
+              class="form-input"
+              placeholder="VD: Nguyễn Văn An"
+              autocomplete="off"
+            />
+            <span class="input-status"></span>
+          </div>
+          <span class="field-error" id="error-name"></span>
+        </div>
+
+        <div class="form-group" id="group-email">
+          <label class="form-label" for="input-email">Địa Chỉ Email</label>
+          <div class="input-wrapper">
+            <input
+              type="text"
+              id="input-email"
+              class="form-input"
+              placeholder="VD: an@gmail.com"
+              autocomplete="off"
+            />
+            <span class="input-status"></span>
+          </div>
+          <span class="field-error" id="error-email"></span>
+        </div>
+
+        <button class="btn btn--primary" id="submit-btn">
+          <span class="btn-text">Gửi Form</span>
+          <span class="btn-icon">✓</span>
+        </button>
+
+        <div class="form-message" id="form-message"></div>
+      </section>
+
+      <!-- ─── MỤC 3: Demo AJAX ─── -->
+      <section class="card card--ajax" id="section-ajax">
+        <div class="card-label">03</div>
+        <div class="card-icon">◎</div>
+        <h2 class="card-title">Tải Dữ Liệu AJAX</h2>
+        <p class="card-desc">Tải dữ liệu bất đồng bộ qua jQuery AJAX — nội dung xuất hiện mà không làm gián đoạn trang.</p>
+
+        <div class="ajax-status" id="ajax-status">
+          <div class="status-idle">
+            <div class="idle-icon">⬡</div>
+            <p>Chưa có dữ liệu. Nhấn nút bên dưới để gửi yêu cầu.</p>
+          </div>
+        </div>
+
+        <button class="btn btn--secondary" id="load-btn">
+          <span class="btn-loader" id="btn-loader"></span>
+          <span class="btn-text" id="load-btn-text">Tải Dữ Liệu</span>
+          <span class="btn-icon">↓</span>
+        </button>
+
+        <button class="btn btn--ghost" id="reset-ajax-btn" style="display:none;">
+          Xóa
+        </button>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <p>Xây dựng với <strong>HTML · CSS · JavaScript · jQuery</strong> — không dùng framework, không reload trang.</p>
+    </footer>
+
+  </div>
+
+  <!-- jQuery CDN -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
